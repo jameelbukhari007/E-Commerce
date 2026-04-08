@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevStudio | Web Developer </title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <!-- HEADER / NAVBAR -->
+    <header class="header" id="header">
+        <nav class="navbar">
+            <a href="#home" class="logo">
+                <span class="logo-icon">✦</span>
+                <span class="logo-text">DevStudio</span>
+            </a>
+            
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#products" class="nav-link">Products</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            
+            <input type="checkbox" id="menu-toggle" class="menu-toggle">
+            <label for="menu-toggle" class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+        <div class="hero-bg"></div>
+        <div class="hero-content">
+            <div class="profile-container">
+                <img src="C:\Users\Salman Khan\Pictures\Screenshots\WhatsApp Image 2026-02-24 at 10.26.46 AM (1).jpeg" alt="Profile" class="profile-img">
+                <div class="profile-ring"></div>
+                <div class="profile-ring-2"></div>
+            </div>
+            
+            <h1 class="hero-title">
+                <span class="title-line">Welcome To</span>
+                <span class="title-highlight">My Portfolio</span>
+            </h1>
+            <p class="hero-subtitle">Web Developer</p>
+            
+            <div class="hero-buttons">
+                <a href="#products" class="btn btn-primary">
+                    <span>View Products</span>
+                    <span class="btn-arrow">→</span>
+                </a>
+                <a href="#contact" class="btn btn-outline">Contact Me</a>
+            </div>
+        </div>
+        
+        <div class="hero-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+            <div class="shape shape-4"></div>
+        </div>
+        
+        <div class="scroll-indicator">
+            <span>Scroll Down</span>
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="about section" id="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">About Me</span>
+                <h2 class="section-title">Know Me Better</h2>
+                <div class="title-underline"></div>
+            </div>
+            
+            <div class="about-content">
+                <div class="about-image">
+                    <img src="C:\Users\Salman Khan\Pictures\Screenshots\WhatsApp Image 2026-02-24 at 10.26.46 AM (1).jpeg"alt="About Me" class="about-img">
+                    <div class="about-badge">
+                        <span class="badge-number">3+</span>
+                        <span class="badge-text">Years Exp</span>
+                    </div>
+                </div>
+                
+                <div class="about-text">
+                    <h3 class="about-heading">Hi, My Name Is Salman Rafiq</h3>
+                    <p class="about-description">
+                        I am a computer science student working on smart home automation projects 
+                        and modern web applications. My passion lies in creating beautiful, 
+                        functional websites and integrating smart technology into everyday life.
+                    </p>
+                    
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <span class="stat-number">50+</span>
+                            <span class="stat-label">Projects</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">30+</span>
+                            <span class="stat-label">Clients</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">99%</span>
+                            <span class="stat-label">Satisfaction</span>
+                        </div>
+                    </div>
+                    
+                    <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRODUCTS SECTION -->
+    <section class="products section" id="products">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Shop Now</span>
+                <h2 class="section-title">My Products</h2>
+                <div class="title-underline"></div>
+            </div>
+            
+            <div class="products-grid">
+                <!-- Product 1 -->
+                <article class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1558089687-f282ffcbc126?w=400&h=300&fit=crop" alt="Smart Home Hub">
+                        <span class="product-badge">New</span>
+                        <div class="product-overlay">
+                            <a href="#contact" class="quick-view">Quick View</a>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Smart Home Hub</h3>
+                        <p class="product-description">Central control for all smart devices with voice commands.</p>
+                        <div class="product-price">
+                            <span class="price-current">$149.99</span>
+                            <span class="price-old">$199.99</span>
+                        </div>
+                        <a href="#contact" class="btn btn-buy">Buy Now</a>
+                    </div>
+                </article>
+                
+                <!-- Product 2 -->
+                <article class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1545454675-3531b543be5d?w=400&h=300&fit=crop" alt="Smart LED Kit">
+                        <span class="product-badge sale">Sale</span>
+                        <div class="product-overlay">
+                            <a href="#contact" class="quick-view">Quick View</a>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Smart LED Kit</h3>
+                        <p class="product-description">RGB lighting with 16 million colors and music sync.</p>
+                        <div class="product-price">
+                            <span class="price-current">$79.99</span>
+                            <span class="price-old">$99.99</span>
+                        </div>
+                        <a href="#contact" class="btn btn-buy">Buy Now</a>
+                    </div>
+                </article>
+                
+                <!-- Product 3 -->
+                <article class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=400&h=300&fit=crop" alt="Website Template">
+                        <span class="product-badge hot">Hot</span>
+                        <div class="product-overlay">
+                            <a href="#contact" class="quick-view">Quick View</a>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Website Template</h3>
+                        <p class="product-description">Modern responsive template for portfolios & brands.</p>
+                        <div class="product-price">
+                            <span class="price-current">$49.99</span>
+                            <span class="price-old">$79.99</span>
+                        </div>
+                        <a href="#contact" class="btn btn-buy">Buy Now</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES SECTION -->
+    <section class="services section" id="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">What I Do</span>
+                <h2 class="section-title">My Services</h2>
+                <div class="title-underline"></div>
+            </div>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <span>&lt;/&gt;</span>
+                    </div>
+                    <h3 class="service-title">Web Development</h3>
+                    <p class="service-description">Custom responsive websites with modern technologies and clean code.</p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <span>🏠</span>
+                    </div>
+                    <h3 class="service-title">Smart Home</h3>
+                    <p class="service-description">Intelligent automation for lighting, security and comfort systems.</p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <span>✦</span>
+                    </div>
+                    <h3 class="service-title">UI/UX Design</h3>
+                    <p class="service-description">Beautiful user-centered designs that convert visitors to customers.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="contact section" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Get In Touch</span>
+                <h2 class="section-title">Contact Me</h2>
+                <div class="title-underline"></div>
+            </div>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3 class="contact-heading">Let's Work Together</h3>
+                    <p class="contact-text">Feel free to reach out for collaborations or just a friendly chat.</p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon">📞</div>
+                            <div class="contact-data">
+                                <span class="contact-label">Phone</span>
+                                <span class="contact-value">03XXXXXXXXX</span>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">✉️</div>
+                            <div class="contact-data">
+                                <span class="contact-label">Email</span>
+                                <span class="contact-value">demo@gmail.com</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="social-links">
+                        <a href="#" class="social-link">FB</a>
+                        <a href="#" class="social-link">TW</a>
+                        <a href="#" class="social-link">IN</a>
+                        <a href="#" class="social-link">GH</a>
+                    </div>
+                </div>
+                
+                <div class="contact-form-container">
+                    <form class="contact-form" action="#" method="POST">
+                        <div class="form-group">
+                            <input type="text" name="name" class="form-input" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" name="email" class="form-input" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea name="message" class="form-input form-textarea" placeholder="Your Message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-submit">Send Message →</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="#home" class="footer-logo">
+                        <span class="logo-icon">✦</span>
+                        <span>DevStudio</span>
+                    </a>
+                    <p class="footer-text">Creating innovative web solutions and smart home products.</p>
+                </div>
+                
+                <div class="footer-links">
+                    <h4 class="footer-title">Quick Links</h4>
+                    <ul class="footer-menu">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#products">Products</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-social">
+                    <h4 class="footer-title">Follow Us</h4>
+                    <div class="social-icons">
+                        <a href="#" class="social-icon">f</a>
+                        <a href="#" class="social-icon">t</a>
+                        <a href="#" class="social-icon">in</a>
+                        <a href="#" class="social-icon">gh</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p class="copyright">© 2026 DevStudio. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <a href="#home" class="back-to-top">↑</a>
+
+</body>
+</html>
